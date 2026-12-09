@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff"/>
+      <stop offset="1" stop-color="#d4f0ff"/>
+    </linearGradient>
+    <clipPath id="tile"><rect width="64" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="url(#sky)"/>
+    <circle cx="14" cy="86" r="40" fill="#8fdc98"/>
+    <circle cx="44" cy="92" r="42" fill="#5cc070"/>
+    <g transform="translate(7 3) scale(.5)">
+      <path d="M22 62 Q6 58 8 44M78 62 Q94 52 90 34" fill="none" stroke="#2a1d3d" stroke-width="6" stroke-linecap="round"/>
+      <rect x="40" y="6" width="20" height="14" rx="4" fill="#c9c6d8" stroke="#2a1d3d" stroke-width="4"/>
+      <rect x="20" y="18" width="60" height="88" rx="18" fill="#ffc531" stroke="#2a1d3d" stroke-width="4"/>
+      <path d="M22 78h56v10a16 16 0 0 1-16 16H38a16 16 0 0 1-16-16z" fill="#e8553a"/>
+      <path d="M30 30q6-7 16-7" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+      <circle cx="38" cy="50" r="7" fill="#fff" stroke="#2a1d3d" stroke-width="3"/>
+      <circle cx="62" cy="50" r="7" fill="#fff" stroke="#2a1d3d" stroke-width="3"/>
+      <circle cx="39.5" cy="51" r="3" fill="#2a1d3d"/>
+      <circle cx="63.5" cy="51" r="3" fill="#2a1d3d"/>
+      <path d="M41 63q9 9 18 0" fill="none" stroke="#2a1d3d" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="29" cy="62" r="4" fill="#ff8a70" opacity=".8"/>
+      <circle cx="71" cy="62" r="4" fill="#ff8a70" opacity=".8"/>
+      <path d="M50 86v12M44 92h12" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
